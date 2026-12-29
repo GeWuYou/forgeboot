@@ -323,7 +323,7 @@ forgeboot/
 本项目采用 [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0) 开源协议。
 
 ```
-Copyright 2024 GeWuYou
+Copyright 2024-2026 GeWuYou
 
 Licensed under the Apache License, Version 2.0 (the "License");
 you may not use this file except in compliance with the License.
